@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Password Generator</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+    <div class="bg-white p-8 rounded-lg shadow-md w-full max-w-md">
+        <h1 class="text-2xl font-bold text-center mb-6">Random Password Generator</h1>
+        
+        <!-- Password Length -->
+        <div class="mb-4">
+            <label for="length" class="block text-sm font-medium text-gray-700 mb-2">Password Length: <span id="lengthValue">12</span></label>
+            <input type="range" id="length" min="4" max="20" value="12" class="w-full">
+        </div>
+        
+        <!-- Character Options -->
+        <div class="mb-6">
+            <h2 class="text-lg font-semibold mb-2">Character Options</h2>
+            <div class="space-y-2">
+                <label class="flex items-center">
+                    <input type="checkbox" id="uppercase" checked class="mr-2">
+                    Include Uppercase Letters
+                </label>
+                <label class="flex items-center">
+                    <input type="checkbox" id="lowercase" checked class="mr-2">
+                    Include Lowercase Letters
+                </label>
+                <label class="flex items-center">
+                    <input type="checkbox" id="numbers" checked class="mr-2">
+                    Include Numbers
+                </label>
+                <label class="flex items-center">
+                    <input type="checkbox" id="special" checked class="mr-2">
+                    Include Special Characters
+                </label>
+            </div>
+        </div>
+        
+        <!-- Generate Button -->
+        <button id="generateBtn" class="w-full bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded mb-4">
+            Generate Password
+        </button>
+        
+        <!-- Password Display -->
+        <div class="bg-gray-100 p-4 rounded">
+            <p class="text-sm text-gray-600 mb-2">Generated Password:</p>
+            <div id="passwordDisplay" class="font-mono text-lg break-all">Click "Generate Password" to create one</div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
